@@ -1,1 +1,0 @@
-# Food-Sourvenir-Ishigaki
